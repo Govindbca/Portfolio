@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  background: var(--bg-color, #f4f4f4);
+  color: var(--text-color, #000);
+  transition: all 0.3s;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(34, 34, 34, 0.9);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(10px);
+}
+
+nav a {
+  color: #fff;
+  margin: 0 1rem;
+  text-decoration: none;
+}
+
+.toggle-theme {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: white;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 2rem;
+}
+
+.hero img {
+  max-width: 350px;
+}
+
+.skills, .projects, .certifications, .experience, .contact {
+  padding: 2rem;
+}
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 1rem;
+}
+
+.skill-card {
+  padding: 1rem;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+.skill-card:hover {
+  transform: scale(1.05);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.glass {
+  background: rgba(255,255,255,0.2);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  padding: 1rem;
+  transition: transform 0.3s;
+}
+.glass:hover {
+  transform: scale(1.03);
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 400px;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: rgba(34, 34, 34, 0.9);
+  color: #fff;
+}
+
+
+
+/* WhatsApp Contact in Contact Section */
+.whatsapp-contact {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.whatsapp-contact a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  background: #25d366;
+  color: white;
+  padding: 0.6rem 1rem;
+  border-radius: 50px;
+  transition: background 0.3s;
+}
+
+.whatsapp-contact a:hover {
+  background: #1ebe5b;
+}
+
+.whatsapp-contact img {
+  width: 30px;
+  height: 30px;
+  margin-right: 0.5rem;
+}
+
+/* Social Media Contact Section */
+.social-media {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 1rem;
+}
+
+.social-icon img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+/* Hover effects */
+.social-icon:hover img {
+  transform: scale(1.2);
+  box-shadow: 0 0 15px currentColor;
+}
+
+/* Brand colors */
+.whatsapp { color: #25D366; }
+.instagram { color: #E1306C; }
+.linkedin { color: #0077B5; }
+.facebook { color: #1877F2; }
+ 
+/* .certifications */
+.certifications ul {
+  list-style: none;
+  padding: 0;
+}
+
+.certifications li {
+  margin: 0.5rem 0;
+}
+
+.certifications a {
+  color: #0077B5; /* LinkedIn blue for trust */
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.certifications a:hover {
+  color: #ff6600; /* Orange hover for attention */
+}
+
+

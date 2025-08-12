@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Govind Kumar | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Govind Kumar</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="toggle-theme">🌙</button>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-text" data-aos="fade-right">
+      <h1>Full Stack Developer</h1>
+      <p>Java • Python • JavaScript • React.js • SQL</p>
+      <button onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">
+        View My Work
+      </button>
+      <a href="Govind__CV .pdf" download><button>Download CV</button></a>
+    </div>
+    <div class="hero-img" data-aos="fade-left">
+      <img src="govind_pic.png" alt="Developer Illustration">
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills">
+    <h2 data-aos="fade-up">Skills</h2>
+    <div class="skill-grid">
+      <div class="skill-card" data-aos="zoom-in">HTML</div>
+      <div class="skill-card" data-aos="zoom-in">CSS</div>
+      <div class="skill-card" data-aos="zoom-in">JavaScript</div>
+      <div class="skill-card" data-aos="zoom-in">React.js</div>
+      <div class="skill-card" data-aos="zoom-in">Java</div>
+      <div class="skill-card" data-aos="zoom-in">Python</div>
+      <div class="skill-card" data-aos="zoom-in">SQL</div>
+      <div class="skill-card" data-aos="zoom-in">UI/UX</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <h2 data-aos="fade-up">Projects</h2>
+    <div class="project-grid">
+      <div class="project-card glass" data-aos="fade-up">
+        <img src="Portfolio.png" alt="Portfolio">
+        <h3>Portfolio</h3>
+        <p>Personal Assistant web app for students.</p>
+        <a href="#">Live Demo</a> | <a href="#">GitHub</a>
+      </div>
+      <div class="project-card glass" data-aos="fade-up">
+        <img src="campus-buddy.png" alt="Campus Buddy">
+        <h3>Campus Buddy 2.0</h3>
+        <p>Personal Assistant web app for students.</p>
+        <a href="#">Live Demo</a> | <a href="#">GitHub</a>
+      </div>
+      <div class="project-card glass" data-aos="fade-up">
+        <img src="voting-system.png" alt="Voting System">
+        <h3>Online Voting System</h3>
+        <p>Secure voting platform with real-time results.</p>
+        <a href="#">Live Demo</a> | <a href="#">GitHub</a>
+      </div>
+      <div class="project-card glass" data-aos="fade-up">
+        <img src="portfolio-hub.png" alt="Portfolio Hub">
+        <h3>Dev Portfolio Hub</h3>
+        <p>Professional portfolio with API integrations.</p>
+        <a href="#">Live Demo</a> | <a href="#">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+<section id="certifications" class="certifications">
+  <h2 data-aos="fade-up">Certifications</h2>
+  <ul>
+    <li data-aos="fade-right">
+      <a href="https://www.coursera.org/account/accomplishments/professional-cert/your-google-ux-cert" target="_blank">
+        Google UX Design Professional Certificate
+      </a>
+    </li>
+    <li data-aos="fade-right">
+      <a href="https://infyspringboard.onwingspan.com/public-certificate/your-java-fullstack-cert" target="_blank">
+        Infosys Springboard Java Full Stack Developer
+      </a>
+    </li>
+    <li data-aos="fade-right">
+      <a href="https://infyspringboard.onwingspan.com/public-certificate/your-python-cert" target="_blank">
+        Introduction to Python (Infosys)
+      </a>
+    </li>
+    <li data-aos="fade-right">
+      <a href="https://www.coursera.org/account/accomplishments/certificate/your-webdev-cert" target="_blank">
+        Introduction to Web Development (Coursera)
+      </a>
+    </li>
+  </ul>
+</section>
+
+
+  <!-- Experience -->
+  <section id="experience" class="experience">
+    <h2 data-aos="fade-up">Experience</h2>
+    <p data-aos="fade-left"><b>KW Solutions Pvt. Ltd</b> – Full Stack Developer Intern (May 2025)</p>
+    <p data-aos="fade-left"><b>Lumina TECH IT</b> – Web Developer Intern (July 2024)</p>
+    
+  </section>
+  
+  <!-- Achievements -->
+  <section id="experience" class="experience">
+    <h2 data-aos="fade-up">Achievements</h2>
+    <p data-aos="fade-left">Hackathon: Flipkart Grid 4.0, IT-Club Hackathon</p>
+  </section>
+
+  <!-- Contact -->
+<section id="contact" class="contact">
+  <h2 data-aos="fade-up">Contact Me</h2>
+  
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message"></textarea>
+    <button type="submit">Send</button>
+  </form>
+
+  
+  <!-- Social Media Contact Section -->
+<div class="social-media" data-aos="fade-up">
+  <h3>Connect with me</h3>
+  <div class="social-icons">
+    <!-- WhatsApp -->
+    <a href="https://wa.me/918709151528?text=Hello%20Govind" target="_blank" class="social-icon whatsapp">
+      <img src="whatsapp-icon.png" alt="WhatsApp">
+    </a>
+    <!-- Instagram -->
+    <a href="https://instagram.com/yourusername" target="_blank" class="social-icon instagram">
+      <img src="instagram-icon.png" alt="Instagram">
+    </a>
+    <!-- LinkedIn -->
+    <a href="https://www.linkedin.com/in/govind-kumar-246a99251" target="_blank" class="social-icon linkedin">
+      <img src="linkedin-icon.png" alt="LinkedIn">
+    </a>
+    <!-- Facebook -->
+    <a href="https://facebook.com/yourusername" target="_blank" class="social-icon facebook">
+      <img src="facebook-icon.png" alt="Facebook">
+    </a>
+  </div>
+</div>
+
+<!-- Click sound -->
+<audio id="clickSound" src="ping.mp3" preload="auto"></audio>
+
+
+  
+  </div>
+</section>
+
+  
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Govind Kumar. All rights reserved.</p>
+  </footer>
+
+  <script>
+    AOS.init();
+  </script>
+
+ 
+
+</body>
+</html>
